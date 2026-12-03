@@ -21,7 +21,7 @@ void checkValidParams(double a, double b, double h, int n) {
         throw "Invalid interval";
     }
 
-    if (h < 0) {
+    if (h <= 0) {
         throw "Step must be greater than 0";
     }
 }
